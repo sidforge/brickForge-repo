@@ -1,0 +1,12 @@
+# per-developer / transient brickForge files
+.claude/active-brick.txt
+.claude/loaded.log
+.claude/backup-*/
+.claude/settings.local.json
+# secrets
+.env
+.env.*
+!.env.example
+# generated
+__pycache__/
+*.pyc

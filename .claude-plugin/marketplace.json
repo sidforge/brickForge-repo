@@ -1,0 +1,14 @@
+{
+  "name": "brickforge-marketplace",
+  "description": "brickForge workflow skills, agents and approval hooks for building code one approved brick at a time",
+  "owner": {
+    "name": "Siddharth Bhattacharya"
+  },
+  "plugins": [
+    {
+      "name": "brickforge",
+      "source": "./",
+      "description": "brickForge workflow skills, agents and approval hooks"
+    }
+  ]
+}

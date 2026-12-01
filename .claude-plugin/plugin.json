@@ -1,0 +1,15 @@
+{
+  "name": "brickforge",
+  "version": "1.0.0",
+  "description": "brickForge: build code one approved brick at a time. Skills for planning, building, spec ingestion, thorough code documentation, and code and security review, plus non-blocking approval hooks. Humans approve the plan and Done.",
+  "author": {
+    "name": "Siddharth Bhattacharya"
+  },
+  "keywords": [
+    "workflow",
+    "code-review",
+    "documentation",
+    "approvals",
+    "guardrails"
+  ]
+}
